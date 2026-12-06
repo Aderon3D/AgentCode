@@ -68,7 +68,7 @@ jobs:
           persist-credentials: false
 
       - name: Run OpenCode
-        uses: anomalyco/opencode/github@e3c4eb242585dcd77be1a867391b7c25fd47ce52  # v1.19.3
+        uses: anomalyco/opencode/github@5b84793faccfc258d866080ae3d9bdc3586c6ae9  # v2.4.4
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
